@@ -1,48 +1,64 @@
 <h1 align="center">Hi 👋, I'm Ibrahim Hamidi</h1>
-<h3 align="center">Junior Front-End Developer | React & Tailwind CSS</h3>
+<h3 align="center">Full-Stack Web Developer & Cybersecurity Technician</h3>
 
 <p align="center">
-  💻 Passionate about building responsive & modern web interfaces <br/>
-  🚀 Always learning and improving my skills
+  💻 Building fast, database-backed web & mobile applications with a security-first mindset <br/>
+  🛡️ Exploring web vulnerabilities, Linux systems, and CTF challenges
+</p>
+
+<p align="center">
+  <a href="https://portfolio-ibrahimkhalil66s-projects.vercel.app/" target="_blank">
+    🌐 <strong>Visit My Portfolio</strong>
+  </a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-* 🔭 I’m currently working on **React & Tailwind projects**
-* 🌱 I’m learning **advanced JavaScript & front-end best practices**
-* 🎯 Goal: Become a professional Fullstack Developer
-* ⚡ I love clean code and modern UI design
+- 🔭 Currently building **Full-Stack Web Applications** with **React, Node.js, Express & PostgreSQL**
+- 🛡️ Studying **Cybersecurity** — focusing on Web Application Security, Linux administration, and Networking
+- 🚩 Actively sharpening offensive & defensive skills through **CTF competitions**
+- ⚡ Focused on clean architecture, maintainable code, and practical problem-solving
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,tailwind,git,github,vscode" />
+**Frontend & Mobile**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,java" />
+</p>
+
+**Backend & Databases**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,python,postgres,mysql,mongodb" />
+</p>
+
+**Systems, Security & Tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,postman" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌐 Portfolio Website
+### 🌐 Personal Portfolio
 
-* Responsive personal portfolio
-* Built with HTML, CSS, JavaScript
-* Deployed online
+- Modern, minimal developer portfolio built with **React, Vite, Tailwind CSS & Framer Motion**
+- Features Dark/Light mode, engineering project breakdowns, and direct messaging
+- Deployed on **Vercel**
 
-🔗 https://yourportfolio.netlify.app
+🔗 **Live:** https://portfolio-ibrahimkhalil66s-projects.vercel.app/
 
 ---
 
-### ⚛️ Siraaj App
+### ⚛️ Siraaj Platform (منصة سراج)
 
-* Built with React & Tailwind CSS
-* Reusable and scalable components
-* Modern and responsive UI
-* Platform connecting employers and job seekers
+- Full-stack platform connecting employers and job seekers
+- Built with **React, Tailwind CSS, Node.js & Express** with edge deployment
+- Scalable component architecture and responsive UI
 
 <p align="center">
   <a href="https://siraaj-app.anouarhamidi2.workers.dev/" target="_blank">
@@ -56,24 +72,23 @@
 
 ---
 
+### 📦 Inventory & Stock Management Backend
+
+- Relational database design and RESTful CRUD API built with **Node.js, Express & SQL**
+- Structured category indexing, stock tracking, and input validation
+
+---
+
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="mailto:ibrahimhamidi1493@gmail.com">Email</a> •
-  <a href="https://linkedin.com/in/ibrahim-hamidi-6a6872332/">LinkedIn</a> •
-  <a href="https://yourportfolio.netlify.app">Portfolio</a>
+  <a href="https://portfolio-ibrahimkhalil66s-projects.vercel.app/" target="_blank">Portfolio</a> •
+  <a href="https://linkedin.com/in/ibrahim-hamidi-6a6872332/" target="_blank">LinkedIn</a> •
+  <a href="mailto:ibrahimhamidi1493@gmail.com">Email</a>
 </p>
 
 ---
 
-## 🧠 Currently Learning
+## ⚡ Philosophy
 
-* React advanced concepts
-* Performance optimization
-* UI/UX best practices
-
----
-
-## ⚡ Fun Fact
-
-I build, break, and improve — every single day 🚀
+Build, break, secure, and improve — every single day 🚀
